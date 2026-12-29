@@ -1,0 +1,4 @@
+{ "tpl": "index.tpl", "out": "index.html", "guion": "../guion_pantalla.txt",
+  "vtt": "../pza-ejemplo.vtt", "musica": "sfx/drone.wav", "vol_musica": 0.3, "W": 1080, "H": 1920,
+  "max_palabras": 3, "sin_traslape": true,
+  "lead": {"1": 0}, "hold": {"1": 0}, "fundido": 0, "mudas": {"cta": 2.4} }
